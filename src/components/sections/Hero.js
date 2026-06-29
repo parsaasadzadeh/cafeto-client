@@ -9,7 +9,7 @@ export default function Hero(){
             <div className="bg-white w-40 h-40 md:w-44 md:h-44 rounded-[1.3rem] flex items-center justify-center border border-gray-200 shrink-0 relative overflow-hidden">
               <Image
                 src="/logocafe.png"
-                alt="لوگوی کافیتو"
+                alt="لوگوی کافه تو"
                 fill
                 sizes="176px"
                 className="object-contain p-4"
@@ -18,9 +18,9 @@ export default function Hero(){
 
             {/* متن */}
             <div className="text-white flex-1 text-center md:text-right space-y-4">
-              <h1 className="text-3xl md:text-4xl font-black">کافیتو</h1>
+              <h1 className="text-3xl md:text-4xl font-black">کافه تو</h1>
               <p className="text-2xl md:text-[2rem] leading-relaxed text-gray-100 font-light">
-                کافه کافیتو، طعم آرامش در قلب شهر
+                کافه تو ، طعم آرامش در قلب شهر
               </p>
 
               <div className="space-y-3 pt-2">

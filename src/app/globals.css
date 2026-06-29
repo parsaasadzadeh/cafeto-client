@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+body {
+  font-family: 'Vazirmatn', sans-serif;
+  background: #fafafa;
+}
+
+.soft-shadow {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+}
+
+.hero-shadow {
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.10);
+}
+
+.code-box {
+  transition: all 0.35s ease;
+  overflow: hidden;
+}
